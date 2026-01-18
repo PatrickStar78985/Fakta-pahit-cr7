@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahasia Terbongkar: Proyek Ronaldo Robot</title>
+    <style>
+        :root {
+            --primary: #c0392b;
+            --dark: #1a1a1a;
+            --accent: #f1c40f;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: white;
+            line-height: 1.6;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 { font-size: 3rem; color: var(--accent); text-transform: uppercase; margin-bottom: 10px; }
+        .warning { background: var(--primary); padding: 5px 15px; font-weight: bold; border-radius: 5px; }
+
+        .container { max-width: 800px; margin: auto; padding: 50px 20px; }
+
+        .story-card {
+            background: #222;
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 0 10px 10px 0;
+            transition: 0.3s;
+        }
+
+        .story-card:hover { transform: scale(1.02); background: #2a2a2a; }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .member {
+            background: var(--primary);
+            padding: 10px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .lontong-section {
+            text-align: center;
+            background: #f1c40f;
+            color: black;
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 50px;
+        }
+
+        footer { text-align: center; padding: 30px; font-size: 0.8rem; color: #666; }
+
+        button {
+            background: var(--accent);
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 50px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="warning">DOKUMEN RAHASIA NEGARA</div>
+    <h1>The Banjarmasin Incident</h1>
+    <p>Kebenaran di balik sosok CR7 yang asli</p>
+    <button onclick="document.getElementById('cerita').scrollIntoView({behavior: 'smooth'})">BONGKAR RAHASIA</button>
+</header>
+
+<div class="container" id="cerita">
+    
+    <div class="story-card">
+        <h3>1. Tragedi di Banjarmasin</h3>
+        <p>Sebelum transfer besar ke Real Madrid, Ronaldo diam-diam terbang ke <strong>Banjarmasin</strong> demi mencicipi Lontong legendaris. Namun naas, di sebuah jalan beraspal, ia terpeleset <em>tai ayam</em> dan menghembuskan nafas terakhirnya.</p>
+    </div>
+
+    <div class="story-card">
+        <h3>2. Pesan Rahasia ke Banjarbaru</h3>
+        <p>Real Madrid panik! Mereka tidak ingin kehilangan investasi jutaan Euro. Mereka segera menghubungi tim ilmuwan paling jenius di <strong>Banjarbaru</strong> untuk melakukan prosedur terlarang.</p>
+    </div>
+
+    <div class="story-card">
+        <h3>3. Tim Ilmuwan "The Banjarbaru 4"</h3>
+        <div class="team-grid">
+            <div class="member">Profesor Nazriel</div>
+            <div class="member">Dokter Figon</div>
+            <div class="member">Abi</div>
+            <div class="member">Sayyid</div>
+        </div>
+    </div>
+
+    <div class="lontong-section">
+        <h2>REKAYASA GENETIK: SEL LONTONG</h2>
+        <p>Para ilmuwan memasang <strong>Jantung Robot</strong> dan <strong>Otak AI</strong>. Karena bingung dengan hobi aslinya, mereka menyuntikkan sel khusus yang membuat sang robot terobsesi pada <strong>Lontong</strong> selamanya.</p>
+        <button onclick="suaraSiu()">AKTIFKAN PROTOKOL SIU!</button>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 - Teori Konspirasi Banjarbaru-Madrid
+</footer>
+
+<script>
+    function suaraSiu() {
+        alert("SIIIIUUUUUUU! Robot Ronaldo Berhasil Diaktivasi! Target: Warung Lontong Terdekat.");
+    }
+</script>
+
+</body>
+</html>
